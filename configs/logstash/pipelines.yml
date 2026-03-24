@@ -1,0 +1,2 @@
+- pipeline.id: spring-app
+  path.config: "/usr/share/logstash/pipeline/*.conf"
